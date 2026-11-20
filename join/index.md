@@ -10,7 +10,13 @@ Our lab welcomes applicants from any backgrounds. Our mission is to develop a di
 We are always in the market for motivated and talented people, even if we do not have an open position currently advertised. I am interested in engaging with you in a conversation about your scientific background and goals for your future career.
 
 ## Current openings
+### PhDs
 
+[PhD position on Metatranscriptomic signatures of meiofaunal community ecology in European temperate rainforests](https://crocus-dla.ac.uk/cr2027_15_metatranscriptomic/)
+
+[PhD position on Biological Bias in Plant Extinction Risk: How Functional Traits Influence IUCN Red List Assessments](https://crocus-dla.ac.uk/cr2027_29_biological/)
+
+### Postdocs
 I am happy to support applications to postdoctoral fellowships such as Marie Curie (European) and Newton (UK) fellowships. Do get in touch directly with me if you are interested in exploring these options.
 
 ## Past openings
